@@ -71,10 +71,12 @@ Install [Homebrew]
 
 **iTerm2 Settings**  
 `brew install --cask font-meslo-lg-nerd-font`  
+Download [Catppuccin] Mocha and Latte  
 Settings -> Profiles  
 -> Colors  
 Enable "Use separate colors for light and dark mode"  
-Color Preset: Solarized  
+Color Preset Dark Mode: catppuccin-mocha  
+Color Preset Light Mode: catppuccin-latte  
 Minimum Contrast: 30  
 -> Text  
 Font: `MesloLGL Nerd Font Mono` 10pt anti-aliased  
@@ -175,3 +177,4 @@ Press `prefix + I` to install plugins
    [Homebrew]: https://brew.sh/
    [Perlbrew]: https://perlbrew.pl/
    [tmux Plugin Manager]: https://github.com/tmux-plugins/tpm
+   [Catppuccin]: https://github.com/catppuccin/iterm
